@@ -1,12 +1,12 @@
 
-Acta evidencia de la reunión de acuerdo y contrato ([link](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Equipo_29_CONTRATO_APLICACIONES_MOVILES.pdf))
+Acta evidencia de la reunión de acuerdo y contrato ([link]())
 ---
 ## 1. INTEGRANTES
 
   1. VEIKO QUIROZ v.quiroz@uniandes.edu.co
   2. RICARDO ARANGO r.arango@uniandes.edu.co
   3. DARWIN MORENO d.moreno11@uniandes.edu.co
-  4. MAURICIO CORREDOR malec@uniandes.edu.co
+  4. BRAYAN SEBASTIAN HERNÁNDEZ bs.hernandezb1@uniandes.edu.co
 
 ---
 ## 2. ACUERDOS GRUPALES
