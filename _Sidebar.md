@@ -1,4 +1,4 @@
-* [HOME - VinilsApp](https://github.com/mgdarwin/VinilosMovilApp/wiki/HOME---VinilosMovilApp)
+* [HOME - VinilosMovilApp](https://github.com/mgdarwin/VinilosMovilApp/wiki/HOME---VinilosMovilApp)
 * **Inception**
    1. [Acuerdos de equipo]() 
    2. [Videos reuniones seguimiento]()
