@@ -22,7 +22,7 @@ Acta evidencia de la reunión de acuerdo y contrato ([link]())
 ---
 ## 3. DESCRIPCION DE METODOLOGIA
 * Días y frecuencia de las reuniones de seguimiento
-  - Lunes 8:00 p.m
+  - Lunes 8:00 p.m (planeación semanal – como evidencia se toma video)
   - Viernes (daily meeting) 8:00 p.m
   - Sabado (daily meeting) 2:00 p.m
 * Duración de las reuniones: por demanda (no más de 45 minutos)
