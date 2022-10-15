@@ -1,6 +1,7 @@
 * [HOME - VinilosMovilApp](https://github.com/mgdarwin/VinilosMovilApp/wiki/00-HOME---VinilosMovilApp)
    
 * **Inception**
+
    ...A ejecutar (10 oct. al 23 oct. 2022) 
    1. [Acuerdos de equipo](https://github.com/mgdarwin/VinilosMovilApp/wiki/01-Acuerdos-del-equipo) 
    2. [Videos reuniones seguimiento]()
