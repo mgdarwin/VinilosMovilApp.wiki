@@ -2,11 +2,11 @@
    
 * **Inception**
 
-   ...A ejecutar (10 oct. al 23 oct. 2022) 
+   ...A ejecutar (10 oct. al 23 oct. 2022) (ok)
    1. [Acuerdos de equipo](https://github.com/mgdarwin/VinilosMovilApp/wiki/Acuerdos-Equipo-(contrato)) 
    2. [Videos reuniones seguimiento](https://github.com/mgdarwin/VinilosMovilApp/wiki/Reuniones-de-seguimiento-Sprint-0)
    3. [Product backlog](https://github.com/mgdarwin/VinilosMovilApp/wiki/Product-Backlog)
-   4. [Diagrama Wireframe navegable](https://www.figma.com/proto/9IPJk9zU2OdZxMYON7dVbh/DesarrolloMovil?node-id=59%3A3&scaling=scale-down&page-id=0%3A1&starting-point-node-id=59%3A3&show-proto-sidebar=1)
+   4. [Diagrama Wireframe navegable](https://www.figma.com/proto/9IPJk9zU2OdZxMYON7dVbh/DesarrolloMovil?node-id=59%3A3&scaling=scale-down&page-id=0%3A1&starting-point-node-id=59%3A3&show-proto-sidebar=1) (ok)
    5. [Retrospectiva]()
 
 * **Sprint 1**
