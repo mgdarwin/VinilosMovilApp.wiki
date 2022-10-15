@@ -26,7 +26,7 @@ Acta evidencia de la reunión de acuerdo y contrato ([link]())
   - Viernes (daily meeting) 8:00 p.m
   - Sabado (daily meeting) 2:00 p.m
 * Duración de las reuniones: por demanda (no más de 45 minutos)
-* Conexiones a través de Slack y Google meets
+* Conexiones a través de Slack.
 * Metodología Agile: Scrum
   - Scrum master: Darwin Moreno
   - Product Owner: equipo mismo
@@ -36,5 +36,6 @@ Acta evidencia de la reunión de acuerdo y contrato ([link]())
   - Implementación
   - Pruebas
   - DONE
-* GITFLOW como flujo de trabajo (Releases, Develop y ramas para cada feature/HUXX), nadie escribirá en Releases o Develop, sino en las ramas de features.
+* GITFLOW como flujo de trabajo (Releases, Develop y ramas para cada feature/HUXX), nadie escribirá en Releases o Develop, sino en las ramas de features. como flujo de trabajo (Master, Develop y ramas para cada feature/HUXX), nadie escribirá en Master o Develop, sino en las ramas de features. Estas últimas se deben integrar en la rama de Develop vía “pull requests” y estos “pull requests” deberán ser aprobados por miembros del equipo de desarrollo luego de revisión del código y ejecución de pruebas locales.  El proceso de integración debe hacerse siguiendo la modalidad “squash and merge”.
 * WIKI: actualizada por cada integrante según corresponda
+* ZOOM:  Utilizada para registro en video de las sesiones del equipo para seguimiento y control de avances.
