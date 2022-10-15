@@ -13,11 +13,11 @@ Finalmente, cada HU posee un **detalle** que puede observarse dando click sobre 
 
 |#|Identificador HU|Nombre HU|Descripción|Responsable|Revisión|PHU|#ITERACIÓN|
 |---|---|---|---|---|---|---|---|
-|1|[HU001]()|Consultar catalogo de álbumes|**Como** usuario visitante **quiero** navegar el catalogo de los álbumes **para** escoger los que mas me interesan |@mauricio-corredor / @veiko-quiroz|@ricardo-arango / @darwin-moreno| -5- |1|
-|2|[HU002]()|Consultar la información detallada de un álbum|**Como** usuario visitante **quiero** ver el detalle de un álbum **para** ampliar la información sobre este y conocer sus detalles y canciones que lo componen |@ricardo-arango / @darwin-moreno|@mauricio-corredor / @veiko-quiroz| -8- |1|
-|3|[HU003]()|Consultar listado de artistas|**Como** usuario visitante **quiero** ver el listado de artistas **para** seleccionar los que mas me interesen|@ricardo-arango|@darwin-moreno| -5- |2|
+|1|[HU001]()|Consultar catalogo de álbumes|**Como** usuario visitante **quiero** navegar el catalogo de los álbumes **para** escoger los que mas me interesan |@mauricio-corredor / @veiko-quiroz|@ricardo-arango / @darwin-moreno| - - | |
+|2|[HU002]()|Consultar la información detallada de un álbum|**Como** usuario visitante **quiero** ver el detalle de un álbum **para** ampliar la información sobre este y conocer sus detalles y canciones que lo componen |@ricardo-arango / @darwin-moreno|@mauricio-corredor / @veiko-quiroz| - - | |
+|3|[HU003]()|Consultar listado de artistas|**Como** usuario visitante **quiero** ver el listado de artistas **para** seleccionar los que mas me interesen|@ricardo-arango|@darwin-moreno| - - | |
 |4|[HU004]()|Consultar la información detallada de un artista|**Como** usuario visitante **quiero** ver el detalle de un artista **para** ampliar la información sobre él |@mauricio-corredor / @veiko-quiroz|@ricardo-arango / @darwin-moreno| -5- |2|
-|5|[HU005]()|Consultar listado de coleccionistas|**Como** usuario visitante **quiero** ver el listado de coleccionistas **para** escoger el que mas me interese|@darwin-moreno|@mauricio-corredor| -3- |2|
-|6|[HU006]()|Consultar la información detallada de coleccionista|**Como** usuario visitante **quiero** ver el detalle de un coleccionista para conocer sus gustos musicales|@mauricio-corredor|@ricardo-arango| -5- |3|
-|7|[HU007]()|Crear un álbum|**Como** coleccionista **quiero** agregar un álbum al listado **para** que sea consultado por los demás usuarios de la aplicación|@veiko-quiroz|@darwin-moreno| -5- |3|
-|8|[HU008]()|Asociar tracks con un álbum|**Como** coleccionista **quiero** agregar tracks a un álbum **para** actualizar el catálogo |@ricardo-arango / @darwin-moreno|@mauricio-corredor| -8- |3|
+|5|[HU005]()|Consultar listado de coleccionistas|**Como** usuario visitante **quiero** ver el listado de coleccionistas **para** escoger el que mas me interese|@darwin-moreno|@mauricio-corredor| - - | |
+|6|[HU006]()|Consultar la información detallada de coleccionista|**Como** usuario visitante **quiero** ver el detalle de un coleccionista para conocer sus gustos musicales|@mauricio-corredor|@ricardo-arango| - - | |
+|7|[HU007]()|Crear un álbum|**Como** coleccionista **quiero** agregar un álbum al listado **para** que sea consultado por los demás usuarios de la aplicación|@veiko-quiroz|@darwin-moreno| - - | |
+|8|[HU008]()|Asociar tracks con un álbum|**Como** coleccionista **quiero** agregar tracks a un álbum **para** actualizar el catálogo |@ricardo-arango / @darwin-moreno|@mauricio-corredor| - - | |
