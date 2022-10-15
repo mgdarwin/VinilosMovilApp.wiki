@@ -1,4 +1,4 @@
-* [HOME - VinilosMovilApp](https://github.com/mgdarwin/VinilosMovilApp/wiki/00-HOME---VinilosMovilApp)
+* [HOME - VinilosMovilApp](https://github.com/mgdarwin/VinilosMovilApp/wiki)
    
 * **Inception**
 
