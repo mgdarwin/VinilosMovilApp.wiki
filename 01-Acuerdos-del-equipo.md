@@ -23,9 +23,9 @@ Acta evidencia de la reunión de acuerdo y contrato ([link]())
 ---
 ## 3. DESCRIPCION DE METODOLOGIA
 * Días y frecuencia de las reuniones de seguimiento
-  - Lunes 7:30 p.m
-  - Viernes (daily meeting) 7:30 p.m
-  - Sabado (daily meeting) 4:00 p.m
+  - Lunes 8:00 p.m
+  - Viernes (daily meeting) 8:00 p.m
+  - Sabado (daily meeting) 2:00 p.m
 * Duración de las reuniones: por demanda (no más de 45 minutos)
 * Conexiones a través de Slack y Google meets
 * Metodología Agile: Scrum
@@ -39,4 +39,3 @@ Acta evidencia de la reunión de acuerdo y contrato ([link]())
   - DONE
 * GITFLOW como flujo de trabajo (Releases, Develop y ramas para cada feature/HUXX), nadie escribirá en Releases o Develop, sino en las ramas de features.
 * WIKI: actualizada por cada integrante según corresponda
-
