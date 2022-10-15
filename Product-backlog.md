@@ -6,8 +6,8 @@ Para la estimación del tamaño de las historias de usuario se utiliza la asigna
 - Para cada HU del PBL se hace una ronda de calificación en la cual cada integrante del equipo de desarrollo da una puntuación y luego en consenso se selecciona el puntaje más común. 
 - El paso anterior es repetido hasta finalizar con cada HU proyectada en el PBL.
 
-El resultado de esta planeación se puede ver en el siguiente [video]()y en el siguiente cuadro donde en la columna 7 se han registrado los puntos de HU de cada historia.
-Finalmente, cada HU posee un **detalle** que puede observarse dando click sobre el identificador de cada HU, en el detalle se describen los **criterios de aceptación** y las **subtareas** de cada una de ellas, cada subtarea posee su relación a un **issue** (ver [issues](https://github.com/rarangogi/VinilosApp/issues) ) dentro del proyecto, igualmente puede accederse desde allí por medio del link dispuesto en cada subtarea.
+El resultado de esta planeación se puede ver en el siguiente [video]() y en el siguiente cuadro donde en la columna 7 se han registrado los puntos de HU de cada historia.
+Finalmente, cada HU posee un **detalle** que puede observarse dando click sobre el identificador de cada HU, en el detalle se describen los **criterios de aceptación** y las **subtareas** de cada una de ellas, cada subtarea posee su relación a un **issue** (ver [issues](https://github.com/mgdarwin/VinilosMovilApp/issues) ) dentro del proyecto, igualmente puede accederse desde allí por medio del link dispuesto en cada subtarea.
 ## Product Backlog
 
 
