@@ -1,4 +1,4 @@
-* [HOME - VinilsApp](https://github.com/rarangogi/VinilosApp/wiki)
+* [HOME - VinilsApp](https://github.com/mgdarwin/VinilosMovilApp/wiki/HOME---VinilosMovilApp)
 * **Inception**
    1. [Acuerdos de equipo](https://github.com/rarangogi/VinilosApp/wiki/Acuerdos-del-equipo) 
    2. [Videos reuniones seguimiento](https://github.com/rarangogi/VinilosApp/wiki/Videos-seguimiento---Sprint-Inception)
