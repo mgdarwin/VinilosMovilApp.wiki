@@ -1,7 +1,25 @@
 * [HOME - VinilosMovilApp](https://github.com/mgdarwin/VinilosMovilApp/wiki/HOME---VinilosMovilApp)
+   
+   ...A ejecutar (10 oct. al 23 oct. 2022) 
 * **Inception**
    1. [Acuerdos de equipo](https://github.com/mgdarwin/VinilosMovilApp/wiki/01-Acuerdos-del-equipo) 
    2. [Videos reuniones seguimiento]()
    3. [Product backlog]()
    4. [Diagrama Wireframe navegable](https://www.figma.com/proto/9IPJk9zU2OdZxMYON7dVbh/DesarrolloMovil?node-id=59%3A3&scaling=scale-down&page-id=0%3A1&starting-point-node-id=59%3A3&show-proto-sidebar=1)
    5. [Retrospectiva]()
+
+* **Sprint 1**
+
+   ...A ejecutar (24 oct. al 6 nov. 2022)
+   1. [Videos reuniones seguimiento]()
+
+
+* **Sprint 2**
+
+   ...A ejecutar (7 al 20 nov. 2022)
+   1. [Videos reuniones seguimiento]()
+ 
+* **Sprint 3**
+
+   ...A ejecutar (21 nov. al 4 dic. 2022) 
+   1. [Videos reuniones seguimiento]()
