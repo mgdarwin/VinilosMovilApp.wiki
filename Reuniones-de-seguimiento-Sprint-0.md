@@ -4,4 +4,4 @@
 
 ## Semana 2
  * Martes 18 de octubre 2022
- ([Link]())
+ ([Link](https://uniandes-my.sharepoint.com/:v:/g/personal/d_moreno11_uniandes_edu_co/ESCLu5PqS8VFncwZt2JfOecBHE6ydw7w0VXikKXMjuNzDw?e=NpkZe4))
