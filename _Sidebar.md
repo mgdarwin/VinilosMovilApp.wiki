@@ -7,7 +7,7 @@
    2. [Videos reuniones seguimiento](https://github.com/mgdarwin/VinilosMovilApp/wiki/Reuniones-de-seguimiento-Sprint-0)(ok)
    3. [Product backlog](https://github.com/mgdarwin/VinilosMovilApp/wiki/Product-Backlog) (ok)
    4. [Diagrama Wireframe navegable](https://www.figma.com/proto/9IPJk9zU2OdZxMYON7dVbh/DesarrolloMovil?node-id=59%3A3&scaling=scale-down&page-id=0%3A1&starting-point-node-id=59%3A3&show-proto-sidebar=1) (ok)
-   5. [Retrospectiva](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-0)
+   5. [Retrospectiva Sprint 0](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-0)
 
 * **Sprint 1**
 
@@ -16,7 +16,7 @@
    2. [HUs implementadas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Historias-de-usuario-Sprint-1)
    3. [Diagramas arquitectura](https://github.com/mgdarwin/VinilosMovilApp/wiki/Arquitectura-aplicación-Sprint-1)
    4. [Estrategia de pruebas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-1)
-
+   5. [Retrospectiva Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1)
 
 
 * **Sprint 2**
