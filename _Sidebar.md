@@ -13,6 +13,8 @@
 
    ...A ejecutar (24 oct. al 6 nov. 2022)
    1. [Videos reuniones seguimiento](https://github.com/mgdarwin/VinilosMovilApp/wiki/Reuniones-de-seguimiento-Sprint-1)
+   2. [HUs implementadas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Historias-de-usuario-Sprint-1)
+
 
 
 * **Sprint 2**
