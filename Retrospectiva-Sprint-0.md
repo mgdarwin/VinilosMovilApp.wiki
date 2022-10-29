@@ -30,3 +30,9 @@ Como **herramienta** se hara uso de un tablero en Miro al que tiene acceso el eq
 8. Finalmente, basados en los compromisos grupales se procede a establecer acciones de mejora que permitan tanto individual como grupalmente generar acciones que lleven a potenciar el desempeño del equipo. 
 ---
 ## C - Resultados
+
+Diagrama de estrella de mar.
+![image](https://user-images.githubusercontent.com/78182716/198840833-fb5ddddd-ec11-4243-bbb3-e2348ea15fc3.png)
+
+Resultados y compromisos del equipo.
+![image](https://user-images.githubusercontent.com/78182716/198840862-95e019da-9370-45f4-b9a4-5436ff51f90b.png)
