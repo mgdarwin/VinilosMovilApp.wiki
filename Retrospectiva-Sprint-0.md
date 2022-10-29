@@ -8,7 +8,9 @@ Las cinco categorías son.
 - **LESS OF** - Prácticas o aspectos que no generaron tanto valor como se esperaba. Normalmente no son prioritarias.
 - **KEEP DOING** - Prácticas o aspectos que se tienen en el proyecto y se quieren conservar porque generan beneficios al equipo.
 - **STOP** - Prácticas o aspectos que no son útiles y no generan un valor agregado. Prácticas o aspectos con las que el equipo no se encuentra cómodo.
-Como herramienta se hara uso de un tablero en Miro al que tiene acceso el equipo de trabajo y que se puede acceder **[aquí](https://miro.com/app/board/uXjVPIzlLSQ=/?share_link_id=599469836335)**.
+
+Como **herramienta** se hara uso de un tablero en Miro al que tiene acceso el equipo de trabajo y que se puede acceder **[aquí](https://miro.com/app/board/uXjVPIzlLSQ=/?share_link_id=599469836335)**.
+
 ----
 ## B - Procedimiento de ejecución
 **Parte 1: (10 min) Reflexión individual:**
