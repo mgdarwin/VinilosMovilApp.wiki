@@ -1,1 +1,4 @@
--
+|#|Identificador HU|Nombre HU|Descripción|Responsable|Revisión|PHU|#ITERACIÓN|
+|---|---|---|---|---|---|---|---|
+|1|[HU001](https://github.com/mgdarwin/VinilosMovilApp/wiki/hu001)|Consultar catalogo de álbumes|**Como** usuario visitante **quiero** navegar el catalogo de los álbumes **para** escoger los que mas me interesan |@brayan-hernandez / @veiko-quiroz|@ricardo-arango / @darwin-moreno| - 3 - | 1 |
+|2|[HU002](https://github.com/mgdarwin/VinilosMovilApp/wiki/hu002)|Consultar la información detallada de un álbum|**Como** usuario visitante **quiero** ver el detalle de un álbum **para** ampliar la información sobre este y conocer sus detalles y canciones que lo componen |@ricardo-arango / @darwin-moreno|@brayan-hernandez / @veiko-quiroz| - 5 - | 1 |
