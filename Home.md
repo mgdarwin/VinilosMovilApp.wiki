@@ -1,5 +1,5 @@
 ***
-# Equipo de trabajo XX - Ingeniería de software para aplicaciones móviles
+# Equipo de trabajo 26 - Ingeniería de software para aplicaciones móviles
 
 |Integrantes|Correo electrónico|
 |--|--|
