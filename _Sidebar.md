@@ -16,9 +16,9 @@
    2. [HUs implementadas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Historias-de-usuario-Sprint-1) (progress)
    3. [Diagramas de arquitectura](https://github.com/mgdarwin/VinilosMovilApp/wiki/Arquitectura-aplicación-Sprint-1) (ok)
    4. [Estrategia de pruebas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-1) (ok)
-   5. [Retrospectiva Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (todo)
-   6. [Readme]() (progress)
-   7. [APK]() (progress)
+   5. [Readme]() (progress)
+   6. [APK]() (progress)
+   7. [Retrospectiva Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (todo)
 
 * **Sprint 2**
 
