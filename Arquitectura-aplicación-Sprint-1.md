@@ -9,6 +9,9 @@
 ## 3 - Diagrama de paquetes
 ![Clases_VinilsApp-2-DIAG_PAQUETES](https://user-images.githubusercontent.com/78182716/200138098-17116e2a-65d4-4f28-a9de-cc3b83c2e5b6.png)
 
+## 4 - Diagrama de componentes
+![Clases_VinilsApp-SP2-DIAG_COMPONENTES](https://user-images.githubusercontent.com/78182716/200138309-e4420ddf-c1fa-4525-a190-6b097b631b77.png)
+
 # Diagramas comportamentales
 
 ## 1 - Diagrama de flujo
