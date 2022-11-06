@@ -1,0 +1,1 @@
+## En el siguiente [enlace](https://github.com/mgdarwin/VinilosMovilApp/releases/tag/v1.0.0) se puede acceder al APK del Release 1
