@@ -4,7 +4,7 @@
 |Integrantes|Correo electrónico|
 |--|--|
 |Ricardo Arango|r.arango@uniandes.edu.co|
-|Bryan Sebastian Hernandez|bs.hernandezb1@uniandes.edu.co|
+|Brayan Sebastian Hernandez|bs.hernandezb1@uniandes.edu.co|
 |Veiko Deniss Quiroz|v.quiroz@uniandes.edu.co|
 |Darwin Moreno Galeano|d.moreno11@uniandes.edu.co|
 
