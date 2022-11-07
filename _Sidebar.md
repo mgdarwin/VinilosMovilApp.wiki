@@ -15,7 +15,7 @@
    1. [Videos reuniones seguimiento](https://github.com/mgdarwin/VinilosMovilApp/wiki/Reuniones-de-seguimiento-Sprint-1) (ok)
    2. [HUs implementadas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Historias-de-usuario-Sprint-1) (ok)
    3. [Diagramas de arquitectura](https://github.com/mgdarwin/VinilosMovilApp/wiki/Arquitectura-aplicación-Sprint-1) (ok)
-   4. [Estrategia de pruebas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-1) (ok)
+   4. [Estrategia de pruebas y resultados](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-1) (ok)
    5. [Readme](https://github.com/mgdarwin/VinilosMovilApp/wiki/Readme) (ok)
    6. [APK](https://github.com/mgdarwin/VinilosMovilApp/wiki/Release-v1.0.0) (ok)
    7. [Retrospectiva Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (todo)
