@@ -1,4 +1,4 @@
-## Retrospectiva Equipo 26 - sprint _**1**_
+## Retrospectiva Equipo 26 - **sprint 1**
 ---
 ## A - Metodología
 Se hace uso de la técnica de estrella de mar la cual es un método que incentiva la reflexión del equipo en torno a **5 categorías** para identificar los aspectos o prácticas que generan más valor,  los que no generan valor y los que deberían tenerse en cuenta en los siguientes sprints.
