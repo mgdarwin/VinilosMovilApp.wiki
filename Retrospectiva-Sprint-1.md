@@ -1,4 +1,4 @@
-## Retrospectiva Equipo 26 - sprint _**Inception**_
+## Retrospectiva Equipo 26 - sprint _**1**_
 ---
 ## A - Metodología
 Se hace uso de la técnica de estrella de mar la cual es un método que incentiva la reflexión del equipo en torno a **5 categorías** para identificar los aspectos o prácticas que generan más valor,  los que no generan valor y los que deberían tenerse en cuenta en los siguientes sprints.
@@ -9,7 +9,7 @@ Las cinco categorías son.
 - **KEEP DOING** - Prácticas o aspectos que se tienen en el proyecto y se quieren conservar porque generan beneficios al equipo.
 - **STOP** - Prácticas o aspectos que no son útiles y no generan un valor agregado. Prácticas o aspectos con las que el equipo no se encuentra cómodo.
 
-Como **herramienta** se hara uso de un tablero en Miro al que tiene acceso el equipo de trabajo y que se puede acceder **[aquí](https://miro.com/app/board/uXjVPIz5J6g=/?share_link_id=8277089829)**.
+Como **herramienta** se hara uso de un tablero en Miro al que tiene acceso el equipo de trabajo y que se puede acceder **[aquí](https://miro.com/app/board/uXjVPIz5J6g=/?share_link_id=3876426222)**.
 
 ----
 ## B - Procedimiento de ejecución
