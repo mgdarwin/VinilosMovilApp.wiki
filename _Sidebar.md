@@ -27,9 +27,12 @@
    2. [HUs implementadas]() (progress)
    3. [Diagramas de arquitectura](). (progress)
    4. [Estrategia de pruebas y resultados]() (progress)
+     * [Reporte de defectos]() (todo)
+     * [Análisis de desempeño]() (todo)
    5. [Readme]() (todo)
    6. [APK]() (todo)
    7. [Retrospectiva Sprint 2]() (todo)
+   8. [Burn-down-chart Sprint 1]()
 
  
 * **Sprint 3**
