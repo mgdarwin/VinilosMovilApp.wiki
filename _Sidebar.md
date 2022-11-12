@@ -31,7 +31,7 @@
      * [Análisis de desempeño]() (todo)
    5. [Readme]() (todo)
    6. [APK]() (todo)
-   7. [Retrospectiva Sprint 2]() (todo)
+   7. [Retrospectiva Sprint 2](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (todo)
    8. [Burn-down-chart Sprint 1]()
 
  
