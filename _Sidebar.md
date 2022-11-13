@@ -23,7 +23,7 @@
 * **Sprint 2**
 
    ...A ejecutar (7 al 20 nov. 2022)
-   1. [Videos reuniones seguimiento]() (progress)
+   1. [Videos reuniones seguimiento](https://github.com/mgdarwin/VinilosMovilApp/wiki/Reuniones-de-seguimiento-Sprint-2) (progress)
    2. [HUs implementadas]() (progress)
    3. [Diagramas de arquitectura](). (progress)
    4. [Estrategia de pruebas y resultados]() (progress)
