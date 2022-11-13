@@ -30,3 +30,11 @@ Como **herramienta** se hara uso de un tablero en Miro al que tiene acceso el eq
 8. Finalmente, basados en los compromisos grupales se procede a establecer acciones de mejora que permitan tanto individual como grupalmente generar acciones que lleven a potenciar el desempeño del equipo. 
 ---
 ## C - Resultados
+A continuation se relaciona el resultado del ejercicio de retrospectiva del equipo, se evidencia un enfoque hacia la falencia general del uso de la herramienta Kotlin y de la aplicación de pruebas unitarias mediante espresso.
+
+![image](https://user-images.githubusercontent.com/78182716/201544901-70d3132a-7278-412b-88a8-aede2b981b3f.png)
+
+en este sentido el equipo ha definido una serie de compromisos direccionados hacia la adquisición de mayores conocimientos frente al lenguaje y al APIU de pruebas Espresso. Del mismo modo el equipo se compromete a adelantar las tareas a lo largo del sprint evitando dejar demasiada acumulación de tareas para el fin de semana de la entrega.
+
+![image](https://user-images.githubusercontent.com/78182716/201544919-4aa386c3-355f-4189-8314-46b498d5fa20.png)
+
