@@ -18,7 +18,7 @@
    4. [Estrategia de pruebas y resultados](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-1) (ok)
    5. [Readme](https://github.com/mgdarwin/VinilosMovilApp/wiki/Readme) (ok)
    6. [APK](https://github.com/mgdarwin/VinilosMovilApp/wiki/Release-v1.0.0) (ok)
-   7. [Retrospectiva Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (to do)
+   7. [Retrospectiva Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (ok)
    8. [Burn-down-chart Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Burn-Down-Chart-Sprint-1) (ok)
 
 * **Sprint 2**
