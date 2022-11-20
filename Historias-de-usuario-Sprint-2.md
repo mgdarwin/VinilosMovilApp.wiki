@@ -8,14 +8,15 @@
 
 ## Vista de HU desplegadas en emulador
 
-HU003 - Listado de artistas:
-![image](https://user-images.githubusercontent.com/78182716/202922340-4e66bf40-05a3-47dc-be8c-b9ceff8b3050.png)
+### HU003 - Listado de artistas:
+![image](https://user-images.githubusercontent.com/78182716/202922646-a9ff8b4f-76d5-4466-b280-55b1153806de.png)
 
-HU004 - Detalle de artista:
-![image](https://user-images.githubusercontent.com/78182716/202922369-3bb6812e-0cba-486b-a4d7-d65a7ce27561.png)
+### HU004 - Detalle de artista:
+![image](https://user-images.githubusercontent.com/78182716/202922676-686f0caf-6490-440c-8361-e3c507074c40.png)
 
-HU005 - Listado de coleccionistas:
-![image](https://user-images.githubusercontent.com/78182716/202922384-f72b5f71-9277-4661-85b9-05960bad1146.png)
+### HU005 - Listado de coleccionistas:
+![image](https://user-images.githubusercontent.com/78182716/202922712-3e63c831-605e-4ca9-a5eb-8e2ec5360dad.png)
+
 
 ## Detalle del navGraph implementado
 ![image](https://user-images.githubusercontent.com/78182716/202922462-f8ce511e-f88b-4313-89a6-3b409a0d4264.png)
