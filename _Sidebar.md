@@ -18,16 +18,16 @@
    4. [Estrategia de pruebas y resultados](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-1) (ok)
    5. [Readme](https://github.com/mgdarwin/VinilosMovilApp/wiki/Readme) (ok)
    6. [APK](https://github.com/mgdarwin/VinilosMovilApp/wiki/Release-v1.0.0) (ok)
-   7. **[Retrospectiva Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1)**(ok)
-   8. **[Burn-down-chart Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Burn-Down-Chart-Sprint-1)** (ok)
+   7. **[Retrospectiva Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (ok)**
+   8. **[Burn-down-chart Sprint 1](https://github.com/mgdarwin/VinilosMovilApp/wiki/Burn-Down-Chart-Sprint-1) (ok)**
 
 * **Sprint 2**
 
    ...A ejecutar (7 al 20 nov. 2022)
    1. [Videos reuniones seguimiento](https://github.com/mgdarwin/VinilosMovilApp/wiki/Reuniones-de-seguimiento-Sprint-2) (progress)
    2. **[HUs implementadas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Historias-de-usuario-Sprint-2) (ok)**
-   3. **[Diagramas de arquitectura](https://github.com/mgdarwin/VinilosMovilApp/wiki/Arquitectura-aplicación-Sprint-2)** (ok)
-   4. **[Estrategia de pruebas y resultados](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-2)** (ok)
+   3. **[Diagramas de arquitectura](https://github.com/mgdarwin/VinilosMovilApp/wiki/Arquitectura-aplicación-Sprint-2) (ok)**
+   4. **[Estrategia de pruebas y resultados](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-2) (ok)**
      * [Reporte de defectos]() (to do)
      * [Análisis de desempeño]() (to do)
    5. [Readme]() (to do)
