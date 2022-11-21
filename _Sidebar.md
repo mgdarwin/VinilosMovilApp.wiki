@@ -31,11 +31,9 @@
      * **[Reporte de defectos y microptimizaciones](https://github.com/mgdarwin/VinilosMovilApp/wiki/micro-optimizaciones-Sprint-2) (ok)**
    5. **[Análisis de desempeño (perfilamiento)](https://github.com/mgdarwin/VinilosMovilApp/wiki/Perfilamiento) (ok)**
    6. **[Readme](https://github.com/mgdarwin/VinilosMovilApp/wiki/Readme-Release-2) (ok)**
-   7. [APK](https://github.com/mgdarwin/VinilosMovilApp/wiki/Release-v2.0.0) (progress)
+   7. **[APK](https://github.com/mgdarwin/VinilosMovilApp/wiki/Release-v2.0.0) (ok)**
    8. [Retrospectiva Sprint 2](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (to do)
    9. [Burn-down-chart Sprint 2]() (to do)
-   10. [Perfilamiento]() (to do)
-
 
  
 * **Sprint 3**
