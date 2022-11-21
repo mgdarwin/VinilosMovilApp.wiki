@@ -30,7 +30,7 @@
    4. **[Estrategia de pruebas y resultados](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-2) (ok)**
      * [Reporte de defectos]() (to do)
      * [Análisis de desempeño]() (to do)
-   5. [Readme]() (to do)
+   5. **[Readme](https://github.com/mgdarwin/VinilosMovilApp/wiki/Readme-Release-2) (ok)**
    6. [APK]() (todo)
    7. [Retrospectiva Sprint 2](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (to do)
    8. [Burn-down-chart Sprint 2]() (to do)
