@@ -34,6 +34,7 @@
    6. [APK](https://github.com/mgdarwin/VinilosMovilApp/wiki/Release-v2.0.0) (progress)
    7. [Retrospectiva Sprint 2](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (to do)
    8. [Burn-down-chart Sprint 2]() (to do)
+   9. [Perfilamiento]() (to do)
 
 
  
