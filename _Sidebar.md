@@ -31,7 +31,7 @@
      * [Reporte de defectos]() (to do)
      * [Análisis de desempeño]() (to do)
    5. **[Readme](https://github.com/mgdarwin/VinilosMovilApp/wiki/Readme-Release-2) (ok)**
-   6. [APK]() (todo)
+   6. [APK](https://github.com/mgdarwin/VinilosMovilApp/wiki/Release-v2.0.0) (progress)
    7. [Retrospectiva Sprint 2](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (to do)
    8. [Burn-down-chart Sprint 2]() (to do)
 
