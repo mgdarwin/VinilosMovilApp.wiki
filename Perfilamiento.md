@@ -7,12 +7,14 @@ Se realizo el perfilamiento de la aplicacion Vinilos en el dispositivo y se obtu
 Uso de CPU:
 - Archivo generado al momento de realizar el perfilamiento, se debe importar en la seccion de Profiler de Android Studio para ver los resultados.
 - Dirigirse a la seccion del "profiler" y dar clic en el incono de "+", luego seleccionar "Load from file..." y escoger el archivo.
+- Resultados: En el archivo puede verse como algunas partes de la aplicacion son ejecutadas en el hilo principal y como las llamadas a la API son ejecutadas en hilos separados al revisar que en los hilos de ejecucion se encuentra el componente de Android "NetworkDispatcher", por lo que podemos ver que el hilo principal no se esta encargando de realizar estos procesos adicionales que pueden tardar mas tiempo.
 - https://uniandes-my.sharepoint.com/:u:/g/personal/bs_hernandezb1_uniandes_edu_co/EX8R5-dRE3hDpX9xvtqB9l0BnyyAYOKOqurpvsTntLgoGQ?e=NMYGU9
 
 Uso de RAM:
 - Archivo generado al momento de realizar el perfilamiento, se debe importar en la seccion de Profiler de Android Studio para ver los resultados.
 - Dirigirse a la seccion del "profiler" y dar clic en el incono de "+", luego seleccionar "Load from file..." y escoger el archivo.
 - https://uniandes-my.sharepoint.com/:u:/g/personal/bs_hernandezb1_uniandes_edu_co/EQXf77yQ5I1Oqse3pkvzslsB4MVTY-wU4tDAhwEUv-ONjQ?e=jrYJdh
+- Resultados: Se puede observar en la grafica que la memoria va aumentado uniformemente para cada uno de los aspectos hasta que termina de estabilizarce luego de realizar las pruebas de la aplicacion, los puntos de color rosado encima de la grafica representan interacciones con la aplicacion, podemos ver que al comenzar a ejecutar la aplicacion estos puntos causaron algunos picos de memoria, sin embargo, los ultimos puntos se mantuvieron estables sin muchos cambios.
 - Grafica: 
 
 ![image (3)](https://user-images.githubusercontent.com/98659712/202961016-565f1768-bfb4-4605-8c58-56b716df0bc0.png)
