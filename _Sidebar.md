@@ -35,6 +35,9 @@
    7. [Retrospectiva Sprint 2](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (to do)
    8. [Burn-down-chart Sprint 2]() (to do)
    9. [Perfilamiento]() (to do)
+     * [Dispositivo 1]
+     * [Dispositivo 2]
+     * [Dispositivo 3]
 
 
  
