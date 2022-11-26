@@ -24,19 +24,28 @@
 * **Sprint 2**
 
    ...A ejecutar (7 al 20 nov. 2022)
-   1. **[Videos reuniones seguimiento](https://github.com/mgdarwin/VinilosMovilApp/wiki/Reuniones-de-seguimiento-Sprint-2) (ok)**
-   2. **[HUs implementadas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Historias-de-usuario-Sprint-2) (ok)**
-   3. **[Diagramas de arquitectura](https://github.com/mgdarwin/VinilosMovilApp/wiki/Arquitectura-aplicación-Sprint-2) (ok)**
-   4. **[Estrategia de pruebas y resultados](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-2) (ok)**
-     * **[Reporte de defectos y microptimizaciones](https://github.com/mgdarwin/VinilosMovilApp/wiki/micro-optimizaciones-Sprint-2) (ok)**
-   5. **[Análisis de desempeño (perfilamiento)](https://github.com/mgdarwin/VinilosMovilApp/wiki/Perfilamiento) (ok)**
-   6. **[Readme](https://github.com/mgdarwin/VinilosMovilApp/wiki/Readme-Release-2) (ok)**
-   7. **[APK](https://github.com/mgdarwin/VinilosMovilApp/wiki/Release-v2.0.0) (ok)**
-   8. [Retrospectiva Sprint 2](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-1) (to do)
+   1. [Videos reuniones seguimiento](https://github.com/mgdarwin/VinilosMovilApp/wiki/Reuniones-de-seguimiento-Sprint-2) (ok)
+   2. [HUs implementadas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Historias-de-usuario-Sprint-2) (ok)
+   3. [Diagramas de arquitectura](https://github.com/mgdarwin/VinilosMovilApp/wiki/Arquitectura-aplicación-Sprint-2) (ok)
+   4. [Estrategia de pruebas y resultados](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas---Sprint-2) (ok)
+     * [Reporte de defectos y microptimizaciones](https://github.com/mgdarwin/VinilosMovilApp/wiki/micro-optimizaciones-Sprint-2) (ok)
+   5. [Análisis de desempeño (perfilamiento)](https://github.com/mgdarwin/VinilosMovilApp/wiki/Perfilamiento) (ok)
+   6. [Readme](https://github.com/mgdarwin/VinilosMovilApp/wiki/Readme-Release-2) (ok)
+   7. [APK](https://github.com/mgdarwin/VinilosMovilApp/wiki/Release-v2.0.0) (ok)
+   8. [Retrospectiva Sprint 2]() (to do)
    9. [Burn-down-chart Sprint 2]() (to do)
 
  
 * **Sprint 3**
 
    ...A ejecutar (21 nov. al 4 dic. 2022) 
-   1. [Videos reuniones seguimiento]()
+   1. [Videos reuniones seguimiento]() (progress)
+   2. [HUs implementadas]() (to do)
+   3. [Diagramas de arquitectura]() (to do)
+   4. [Estrategia de pruebas y resultados]() (to do)
+     * [Reporte de defectos y microptimizaciones]() (to do)
+   5. [Análisis de desempeño (perfilamiento)]() (to do)
+   6. [Readme]() (to do)
+   7. [APK]() (to do)
+   8. [Retrospectiva Sprint 3]() (to do)
+   9. [Burn-down-chart Sprint 3]() (to do)
