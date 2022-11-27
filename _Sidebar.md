@@ -33,7 +33,7 @@
    6. [Readme](https://github.com/mgdarwin/VinilosMovilApp/wiki/Readme-Release-2) (ok)
    7. [APK](https://github.com/mgdarwin/VinilosMovilApp/wiki/Release-v2.0.0) (ok)
    8. **[Retrospectiva Sprint 2](https://github.com/mgdarwin/VinilosMovilApp/wiki/Retrospectiva-Sprint-2) (ok)**
-   9. [Burn-down-chart Sprint 2]() (to do)
+   9. **[Burn-down-chart Sprint 2](https://github.com/mgdarwin/VinilosMovilApp/wiki/Burn-Down-Chart-Sprint-2) (ok)**
 
  
 * **Sprint 3**
