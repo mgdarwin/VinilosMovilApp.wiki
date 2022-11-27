@@ -41,7 +41,7 @@
    ...A ejecutar (21 nov. al 4 dic. 2022) 
    1. [Videos reuniones seguimiento](https://github.com/mgdarwin/VinilosMovilApp/wiki/Reuniones-de-seguimiento-Sprint-3) (progress)
    2. [HUs implementadas](https://github.com/mgdarwin/VinilosMovilApp/wiki/Historias-de-usuario-sprint-3) (progress)
-   3. [Diagramas de arquitectura]() (to do)
+   3. **[Diagramas de arquitectura](https://github.com/mgdarwin/VinilosMovilApp/wiki/Arquitectura-Aplicación-Sprint-3) (ok)**
    4. **[Estrategia de pruebas y resultados](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas-Sprint-3) (ok)**
      * [Reporte de defectos y microptimizaciones]() (to do)
    5. [Análisis de desempeño (perfilamiento)]() (to do)
