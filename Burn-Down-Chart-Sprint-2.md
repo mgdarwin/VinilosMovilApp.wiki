@@ -7,7 +7,7 @@
 
 - Se observa que el cierre de la primera HU requirió de un poco mas de tiempo pero que al final fue compensado por la velocidad de ejecución de la HU004 y HU005 cumpliéndoselas con la meta pactada.
 
-- Para el sprint 3 se estiman un total de 11 PHU lo que equivaldría a aumentar la velocidad del equipo pero que es posible realizarla dado que es un incremento moderado, cuantificado en un 18.18%, tarea que se ve posible dado que para el sprint 1 se logró incrementar e un 12,5%.
+- Para el sprint 3 se estiman un total de 11 PHU lo que equivaldría a aumentar la velocidad del equipo pero que es posible realizarla dado que es un incremento moderado, cuantificado en un 18.18%, tarea que se ve posible dado que para el sprint 1 se logró incrementar en un 12,5% dicha velocidad sin mayores contratiempos.
 
 
 
