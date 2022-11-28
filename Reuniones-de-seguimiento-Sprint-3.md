@@ -9,7 +9,7 @@ Participantes:
 
 - Ricardo Arango
 - Brayan Hernandez
-- Seiko Quiroz
+- Veiko Quiroz
 - Darwin Moreno
 
 A continuation se resumen los principales acuerdos y distribución de actividades
