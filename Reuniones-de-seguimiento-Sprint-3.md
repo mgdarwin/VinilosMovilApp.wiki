@@ -1,6 +1,6 @@
 ## Semana 7
  * Miércoles 23 de noviembre de 2022
- ([Link](https://uniandes-my.sharepoint.com/:v:/g/personal/d_moreno11_uniandes_edu_co/EW9ujdZnR-RAka3jC7dfuF8B2AGhqEnJf6pMaLZSS_WcGg?e=NpxlSC)) 
+ ([Link Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_moreno11_uniandes_edu_co/EW9ujdZnR-RAka3jC7dfuF8B2AGhqEnJf6pMaLZSS_WcGg?e=NpxlSC)) 
 
 ## Semana 8
 
