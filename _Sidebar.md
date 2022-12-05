@@ -45,7 +45,7 @@
    4. **[Estrategia de pruebas y resultados](https://github.com/mgdarwin/VinilosMovilApp/wiki/Estrategia-de-pruebas-Sprint-3) (ok)**
      * [Reporte de defectos y microptimizaciones]() (to do)
    5. [Análisis de desempeño (perfilamiento)]() (to do)
-   6. [Readme]() (to do)
+   6. **[Readme](https://github.com/mgdarwin/VinilosMovilApp/wiki/Readme-Release-3) (ok)**
    7. [APK]() (to do)
    8. [Retrospectiva Sprint 3]() (to do)
    9. [Burn-down-chart Sprint 3]() (to do)
