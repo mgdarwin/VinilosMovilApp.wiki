@@ -9,7 +9,7 @@ Las cinco categorías son.
 - **KEEP DOING** - Prácticas o aspectos que se tienen en el proyecto y se quieren conservar porque generan beneficios al equipo.
 - **STOP** - Prácticas o aspectos que no son útiles y no generan un valor agregado. Prácticas o aspectos con las que el equipo no se encuentra cómodo.
 
-Como **herramienta** se hara uso de un tablero en Miro al que tiene acceso el equipo de trabajo y que se puede acceder **[aquí](https://miro.com/app/board/uXjVP__qgRQ=/?share_link_id=73381099899)**.
+Como **herramienta** se hara uso de un tablero en Miro al que tiene acceso el equipo de trabajo y que se puede acceder **[aquí](https://miro.com/app/board/uXjVP8j3eDo=/?share_link_id=990191382286)**.
 
 ----
 ## B - Procedimiento de ejecución
