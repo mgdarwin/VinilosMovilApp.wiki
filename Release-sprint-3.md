@@ -1,1 +1,1 @@
-Aqui
+[Enlace al Release](https://github.com/mgdarwin/VinilosMovilApp/releases/tag/v3.0.0)
